@@ -5,7 +5,7 @@
 独立开发者汪君，专注 AI Agent、提示词工程和隐私优先的本地工具。
 
 [![Website](https://img.shields.io/badge/website-puhuiai.github.io-2f81f7)](https://puhuiai.github.io/website/)
-[![Products](https://img.shields.io/badge/products-4%20tools-f05a43)](https://puhuiai.github.io/website/)
+[![5 products](https://img.shields.io/badge/products-5%20products-f05a43)](https://puhuiai.github.io/website/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-4b5563)](https://github.com/puhuiai?tab=repositories)
 
 ## 产品
